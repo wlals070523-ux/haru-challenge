@@ -548,7 +548,7 @@ async function savePNG(){if(!S.art){toast('먼저 활동 ②에서 그림을 액
   x.textAlign='left';x.font='26px Jua, sans-serif';x.fillStyle='#fff';x.fillText('나의 응원 카드',70,720);x.font='22px Jua, sans-serif';x.fillStyle='#ffe9a8';
   [...S.cards].sort().slice(0,6).forEach((i,k)=>x.fillText('💌 '+CARDS[i],70+(k%2)*380,760+Math.floor(k/2)*34));
   x.font='26px Jua, sans-serif';x.fillStyle='#fff';x.fillText('나의 용기 배지',830,720);x.font='34px Jua, sans-serif';[...S.badges].forEach((id,k)=>x.fillText(BADGES.find(b=>b[0]===id)[1],830+k*70,770));
-  x.textAlign='center';x.font='20px Jua, sans-serif';x.fillStyle='#aeb3e0';x.fillText('용기 있게 시작하는 하루의 도전 · 만든 사람 이경미 선생님 · elisa30@naver.com',W/2,872);
+  x.textAlign='center';x.font='20px Jua, sans-serif';x.fillStyle='#aeb3e0';x.fillText('용기 있게 시작하는 하루의 도전',W/2,872);
   const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='나의_용기_작품.png';document.body.appendChild(a);a.click();a.remove();toast('💾 작품을 저장했어요!')}
 function roundRect(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
 

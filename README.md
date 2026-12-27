@@ -4,4 +4,3 @@
 
 - 실행: index.html (GitHub Pages 주소로 열기)
 - 활동: ① 점 미션 ② 나의 그림액자 ③ 나의 별자리, 미니 전시관
-- 만든 사람: 이경미 선생님 (elisa30@naver.com)
